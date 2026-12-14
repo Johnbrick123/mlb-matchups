@@ -281,7 +281,7 @@ tr:last-child td{{border-bottom:none}}.note{{color:var(--muted);font-size:12.5px
 <h2>E. A team's runs distribution by its score</h2>
 <table><thead><tr><th>Team score</th><th class="n">n</th><th class="n">mean</th><th class="n">std</th><th class="n">p25 / p50 / p75 / p90</th><th class="n">scores 6+</th><th class="n">held ≤1</th></tr></thead><tbody>{erows}</tbody></table>
 <div class="note">A top-band (80–99) team scores 6+ runs ~61% of the time and is held to ≤1 only ~6% — but the score is capped at 100, so "100+" essentially never happens. Even elite spots carry big variance (std ~3–4).</div>
-</div></body></html>"""
+</div><script data-goatcounter="https://johnbrickpicks.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>"""
     open(os.path.join(HERE,"research.html"),"w",encoding="utf-8").write(html)
     print("Wrote research.html")
 
